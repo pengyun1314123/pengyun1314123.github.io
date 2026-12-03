@@ -29,7 +29,7 @@
 
 ## 个人优势
 
-- **全栈交付**：熟练掌握基于 LLM 的对话交互系统研发、提示词优化、MCP / A2A / Agent-Server、意图识别与工具调用、Agent 记忆系统；熟悉 **RAG 与向量检索（Milvus / Qdrant / Elasticsearch）**，熟悉 ASR / LLM / TTS / CGCV 数字人全流程以及算法前后端协作，能单人从 0 到 1 构建完整应用，覆盖 Docker、K8s、Redis、MQ、数据库等工作。
+- **全栈交付**：熟练掌握基于 LLM 的对话交互系统研发、提示词优化、**LangChain** 编排、MCP / A2A / Agent-Server、意图识别与工具调用、Agent 记忆系统；熟悉 **RAG 与向量检索（Milvus / Qdrant / Elasticsearch）**，熟悉 ASR / LLM / TTS / CGCV 数字人全流程以及算法前后端协作，能单人从 0 到 1 构建完整应用，覆盖 Docker、K8s、Redis、MQ、数据库等工作。
 - **多模态生成**：文生图、图生图、文生视频、图生视频、文生 3D、图生 3D 与 3D 纹理生成；熟悉 Tripo、混元 3D 等大模型的自定义部署，UniTex 纹理模型部署，以及 ComfyUI 部署与调用。
 - **算法底座**：熟悉各类 AI 算法（SMPL 系列、GAN 系列、Transformer 系列、Diffusion 系列等）与几何空间算法、常用图像处理技术；长期投入 3D 姿态估计、动作生成、人脸 / 人体重建和 3D Gaussian Splatting，思维严谨、工作认真负责。
 - **评测与自进化**：建设内部评测平台，覆盖 LLM 评测对比、自进化对话、多模态大模型评测，沉淀**几千条级别评测数据集 10+ 个**及若干小样本集，并随产品运营与真实聊天反馈持续增补；打通**聊天反馈 → 评测 → 蒸馏 / 后训练（LoRA）→ 自进化**的迭代闭环，支撑模型选型与能力持续升级。
@@ -55,7 +55,7 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 
 | 方向 | 我能做什么 | 关键词 |
 | --- | --- | --- |
-| AI 对话与 Agent | LLM 对话系统、提示词优化、MCP / A2A / Agent-Server、意图识别、工具调用 | LLM · MCP · A2A · Agent · Skill |
+| AI 对话与 Agent | LLM 对话系统、提示词优化、LangChain 编排、MCP / A2A / Agent-Server、意图识别、工具调用 | LLM · LangChain · MCP · A2A · Agent · Skill |
 | AIGC 多模态生成 | 文 / 图生图、文 / 图生视频、文 / 图生 3D、纹理与动作生成，含模型部署与 ComfyUI 编排 | T2I · I2I · T2V · I2V · T2-3D · LoRA |
 | 数字人全链路 | ASR → LLM → TTS → 口型 / 表情 / 动作 → 渲染 → 编码，2D / 3D 双路线 | ASR · TTS · audio2face · 3DGS |
 | 3D 视觉与人体 | 姿态估计、动作生成、SMPL 人体重建、人脸 / 头发 / 服装重建 | SMPL · 3D Pose · 3DMM · UE |
@@ -125,7 +125,7 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 | --- | --- |
 | 语言 | `C++` `Python` `GLSL` `CUDA` |
 | AI / 算法 | `PyTorch` `Jittor` `TensorRT` `Transformer` `Diffusion` `LoRA` |
-| Agent / 工程 | `MCP` `A2A` `Agent-Server` `RAG` `向量检索` `ComfyUI` `Docker` `K8s` |
+| Agent / 工程 | `LangChain` `MCP` `A2A` `Agent-Server` `RAG` `向量检索` `ComfyUI` `Docker` `K8s` |
 | 3D / 渲染 | `OpenGL` `Direct3D` `Unreal Engine` `glTF` `3D Gaussian Splatting` |
 | 数据 / 服务 | `Redis` `MQ` `PostgreSQL` `GIS / 空间数据` |
 
