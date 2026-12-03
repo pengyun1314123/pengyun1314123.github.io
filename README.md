@@ -4,7 +4,7 @@
 
 ### AI 算法与全栈工程师 ｜ 京东 / 腾讯 · AIGC 多模态生成 · 数字人 · 3D 视觉
 
-**把算法做成能跑、能落地、能交付的系统。** 目前在京东做算法工程，围绕 LLM / Agent、**AIGC 全模态生成**（图像 / 视频 / 3D / 纹理 / 动作）与数字人做 0→1 应用落地；此前在腾讯担任 3D 数字人技术负责人，负责商业化数字人与超写实数字人研发。
+**把算法做成能跑、能落地、能交付的系统。** 目前在京东做算法工程，围绕 LLM / Agent（记忆、RAG / 向量检索、后训练 LoRA / 蒸馏）、**AIGC 全模态生成**（图像 / 视频 / 3D / 纹理 / 动作）与数字人做 0→1 应用落地；此前在腾讯担任 3D 数字人技术负责人，负责商业化数字人与超写实数字人研发。
 
 [![京东](assets/badges/jd.svg)](https://www.jd.com/)
 [![腾讯](assets/badges/tencent.svg)](https://www.tencent.com/)
@@ -19,20 +19,20 @@
 
 ## 关于我
 
-我是一名偏工程落地的 AI 算法与全栈工程师，**现任京东算法工程师，此前在腾讯担任 3D 数字人技术负责人**。职业路径从 GIS 空间数据与实时渲染起步，经过 PC / 移动端 / VR 图形引擎与腾讯的 3D 数字人技术攻坚，走到今天京东的大模型应用与 AI 编程全栈交付。
+我是一名算法与工程并重的 AI 工程师，**现任京东算法工程师，此前在腾讯担任 3D 数字人技术负责人**。职业路径从 GIS 空间数据与实时渲染起步，经过 PC / 移动端 / VR 图形引擎与腾讯的 3D 数字人技术攻坚，走到今天京东的大模型应用与 AI 编程全栈交付。在大模型侧，我关注的不止是把系统跑起来，也包括**后训练（LoRA / 蒸馏）与 Agent 记忆、RAG / 向量检索**，以及由聊天反馈驱动的评测与自进化闭环。
 
-- **京东（当前）**：负责 2D / 3D 数字人全流程研发，LLM / Agent-Server / Skill 系统，**AIGC 多模态生成应用**（文 / 图生图、文 / 图生视频、文 / 图生 3D、纹理生成），以及 LLM 与多模态评测平台建设。
+- **京东（当前）**：负责 2D / 3D 数字人全流程研发，LLM / Agent-Server / Skill 系统、**Agent 记忆与 RAG / 向量检索**，**AIGC 多模态生成应用**（文 / 图生图、文 / 图生视频、文 / 图生 3D、纹理生成），以及 LLM 与多模态评测平台建设，并探索后训练与自进化机制。
 - **腾讯（上一段）**：作为 3D 数字人技术负责人，负责商业化数字人、UE5 驱动渲染插件、姿态估计与人体 / 人脸 / 头发 / 服装重建，并参与超写实数字人研发。
 - **底层积累**：图形管线、物理模拟、性能剖析与移动端包体控制有长期实操经验——曾将渲染模块压缩到 **2 MB 以内**，集成到 App 后相比 Unity 等引擎方案包体缩小数倍。
 
-一句话定位：**既能写 C++ 渲染管线和 UE 插件，也能用 Python 把 LLM / Agent 与 AIGC 生成模型串成完整产品的人。**
+一句话定位：**既能写 C++ 渲染管线和 UE 插件，也能用 Python 把 LLM / Agent（记忆、RAG / 向量检索）与 AIGC 生成模型串成完整产品，并往后训练（LoRA / 蒸馏）与自进化持续打磨的人。**
 
 ## 个人优势
 
-- **全栈交付**：熟练掌握基于 LLM 的对话交互系统研发、提示词优化、MCP / A2A / Agent-Server、意图识别与工具调用；熟悉 ASR / LLM / TTS / CGCV 数字人全流程以及算法前后端协作，能单人从 0 到 1 构建完整应用，覆盖 Docker、K8s、Redis、MQ、数据库等工作。
+- **全栈交付**：熟练掌握基于 LLM 的对话交互系统研发、提示词优化、MCP / A2A / Agent-Server、意图识别与工具调用；熟悉 **Agent 记忆系统、RAG 与向量检索（Milvus / Qdrant / Elasticsearch）**，熟悉 ASR / LLM / TTS / CGCV 数字人全流程以及算法前后端协作，能单人从 0 到 1 构建完整应用，覆盖 Docker、K8s、Redis、MQ、数据库等工作。
 - **多模态生成**：文生图、图生图、文生视频、图生视频、文生 3D、图生 3D 与 3D 纹理生成；熟悉 Tripo、混元 3D 等大模型的自定义部署，UniTex 纹理模型部署，以及 ComfyUI 部署与调用。
 - **算法底座**：熟悉各类 AI 算法（SMPL 系列、GAN 系列、Transformer 系列、Diffusion 系列等）与几何空间算法、常用图像处理技术；长期投入 3D 姿态估计、动作生成、人脸 / 人体重建和 3D Gaussian Splatting，思维严谨、工作认真负责。
-- **评测体系**：建设内部评测平台，覆盖 LLM 评测对比、自进化对话、多模态大模型评测，支撑模型选型与能力升级。
+- **评测与自进化**：建设内部评测平台，覆盖 LLM 评测对比、自进化对话、多模态大模型评测，并打通**聊天反馈 → 评测 → 蒸馏 / 后训练（LoRA）→ 自进化**的迭代闭环，支撑模型选型与能力持续升级。
 - **AI 编程下的工程化**：以 AI 编程驱动全栈交付，做 v2v 模型训练部署、前端网页与移动端、后端模型 API、大模型服务部署，以及 Agent / Skill 能力建设。
 
 ## AIGC 生成能力
@@ -122,8 +122,8 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 | 类别 | 主要使用 |
 | --- | --- |
 | 语言 | `C++` `Python` `GLSL` `CUDA` |
-| AI / 算法 | `PyTorch` `Jittor` `TensorRT` `Transformer` `Diffusion` |
-| Agent / 工程 | `MCP` `A2A` `Agent-Server` `ComfyUI` `Docker` `K8s` |
+| AI / 算法 | `PyTorch` `Jittor` `TensorRT` `Transformer` `Diffusion` `LoRA` |
+| Agent / 工程 | `MCP` `A2A` `Agent-Server` `RAG` `向量检索` `ComfyUI` `Docker` `K8s` |
 | 3D / 渲染 | `OpenGL` `Direct3D` `Unreal Engine` `glTF` `3D Gaussian Splatting` |
 | 数据 / 服务 | `Redis` `MQ` `PostgreSQL` `GIS / 空间数据` |
 
@@ -165,6 +165,7 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 | 数字人 / 头像驱动 | [LiveAvatar](https://github.com/pengyun1314123/LiveAvatar) · [FlashAvatar-code](https://github.com/pengyun1314123/FlashAvatar-code) · [opentalking](https://github.com/pengyun1314123/opentalking) · [LiveTalking](https://github.com/pengyun1314123/LiveTalking) | [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) · [SoulX-FlashTalk](https://github.com/Soul-AILab/SoulX-FlashTalk) |
 | 人体重建与姿态估计 | [Multi-RoI](https://github.com/pengyun1314123/Multi-RoI) · [FMPose3D](https://github.com/pengyun1314123/FMPose3D) · [LAM](https://github.com/pengyun1314123/LAM) | [GVHMR](https://github.com/zju3dv/GVHMR) · [PromptHMR](https://github.com/yufu-wang/PromptHMR) |
 | 大模型推理与 Agent | [vllm](https://github.com/pengyun1314123/vllm) · [minimind](https://github.com/pengyun1314123/minimind) · [awesome-llm-apps](https://github.com/pengyun1314123/awesome-llm-apps) | [SGLang](https://github.com/sgl-project/sglang) · [MCP Servers](https://github.com/modelcontextprotocol/servers) |
+| Agent 记忆 / RAG / 向量检索 | [TencentDB-Agent-Memory](https://github.com/pengyun1314123/TencentDB-Agent-Memory) · [LightRAG](https://github.com/pengyun1314123/LightRAG) · [RAG-Anything](https://github.com/pengyun1314123/RAG-Anything) · [PIKE-RAG](https://github.com/pengyun1314123/PIKE-RAG) · [langchain-tutorials](https://github.com/pengyun1314123/langchain-tutorials) | [mem0](https://github.com/mem0ai/mem0) · [Letta](https://github.com/letta-ai/letta) · [Milvus](https://github.com/milvus-io/milvus) · [Qdrant](https://github.com/qdrant/qdrant) |
 | 物理仿真与动作生成 | [ProtoMotions](https://github.com/pengyun1314123/ProtoMotions) · [ppf-contact-solver](https://github.com/pengyun1314123/ppf-contact-solver) | [Genesis](https://github.com/Genesis-Embodied-AI/Genesis) · [MuJoCo](https://github.com/google-deepmind/mujoco) |
 | AI 工程实践 | [AIGuide](https://github.com/pengyun1314123/AIGuide) · [llama-cookbook](https://github.com/pengyun1314123/llama-cookbook) | [Claude Code](https://github.com/anthropics/claude-code) · [OpenAI Codex](https://github.com/openai/codex) |
 
@@ -173,7 +174,7 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 - **GitHub**：[@pengyun1314123](https://github.com/pengyun1314123) — 最方便，欢迎提 Issue 或直接交流。
 - **邮箱**：[pengyun1314123@126.com](mailto:pengyun1314123@126.com)
 - **微信**：pengyun1314123
-- **欢迎交流**：大模型应用、Agent / Skill、数字人方案、3D 重建与 AIGC 落地。目前在京东做算法工程，也很乐意聊聊 AI 编程带来的新可能。
+- **欢迎交流**：大模型应用、Agent / Skill / 记忆系统、RAG 与向量检索、后训练（LoRA / 蒸馏）、数字人方案、3D 重建与 AIGC 落地。目前在京东做算法工程，也很乐意聊聊 AI 编程带来的新可能。
 
 ## 近期动态
 
