@@ -127,7 +127,7 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 | 类别 | 主要使用 |
 | --- | --- |
 | 语言 | `C++` `Python` `GLSL` `CUDA` |
-| AI / 算法 | `PyTorch` `Jittor` `TensorRT` `Transformer` `Diffusion` `LoRA` |
+| AI / 算法 | `PyTorch` `TensorRT` `Transformer` `Diffusion` `LoRA` `DPO`  |
 | Agent / 工程 | `LangChain` `MCP` `A2A` `Agent-Server` `RAG` `向量检索` `ComfyUI` `Docker` `K8s` |
 | 3D / 渲染 | `OpenGL` `Direct3D` `Unreal Engine` `glTF` `3D Gaussian Splatting` |
 | 数据 / 服务 | `Redis` `MQ` `PostgreSQL` `GIS / 空间数据` |
