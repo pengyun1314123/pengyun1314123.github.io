@@ -154,6 +154,8 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 | 微调游乐场 | LoRA 参数量与显存实时计算器、7 种微调方法对比、带注解核心代码、训练 loss 曲线模拟 |
 | 多模态世界 | ViT + 投影层 + LLM 架构 3D 可视化、图像 token 逐阶段产物、LLaVA 两阶段训练 |
 | 知识文档 | 三篇系统化文档：架构与核心公式、微调原理与代码注解、数据全流程 |
+| 模型压缩 | 剪枝，量化，蒸馏 |
+| 自进化 | 信号源 × 进化载体 × 场景 判别器|
 
 主要覆盖：预训练目标（CLM / MLM）、数据清洗 / 去重 / PII / 去污染、BPE、注意力 / RoPE / GQA、LoRA / QLoRA / Adapter / Prefix / DPO、ViT 视觉 token 对齐等。技术栈为 Python Flask 后端 + HTML / JS / Three.js 前端，线上版本已静态化托管在 GitHub Pages。
 
