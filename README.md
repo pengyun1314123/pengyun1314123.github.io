@@ -19,7 +19,7 @@
 [![PyTorch](assets/badges/pytorch.svg)](https://pytorch.org/)
 [![Location: Beijing](assets/badges/location.svg)](https://github.com/pengyun1314123)
 
-[关于我](#关于我) · [个人优势](#个人优势) · [AIGC 生成能力](#aigc-生成能力) · [能力矩阵](#能力矩阵) · [工作经历](#工作经历) · <a href="https://pengyun1314123.github.io/VLMTune/" style="color:#d97706;font-weight:600">🟠 教学实验室</a> · [代表系统](#代表系统数字人实时交互链路) · [关注方向](#关注方向与技术雷达) · [联系](#联系)
+[关于我](#关于我) · [个人优势](#个人优势) · [AIGC 生成能力](#aigc-生成能力) · [能力矩阵](#能力矩阵) · [工作经历](#工作经历) · <a href="https://pengyun1314123.github.io/VLMTune/" style="color:#d97706;font-weight:600">🟠 教学实验室</a> · <a href="https://pengyun1314123.github.io/embodied-ai-work/" style="color:#0ea5e9;font-weight:600">🔵 具身智能平台</a> · [代表系统](#代表系统数字人实时交互链路) · [关注方向](#关注方向与技术雷达) · [联系](#联系)
 
 ---
 
@@ -167,6 +167,22 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 
 > 这个项目我还会**持续增加更多功能和教学内容**，欢迎到 <a href="https://github.com/pengyun1314123/VLMTune" style="color:#d97706;font-weight:600">github.com/pengyun1314123/VLMTune</a> 点个 **Star ⭐** 跟踪后续更新，也欢迎提 Issue 交流。
 
+## 具身智能实操平台 · embodied-ai-work
+
+把具身智能算法工程师的日常做成了一个**可在浏览器里逐项执行的实操平台**：从数据清洗与 LeRobot v3 格式转换，到 VLA / ACT / Diffusion Policy / Flow Matching / AWAC 训练，再到推理部署、量化、域随机化与 Sim2Real 评测。24 项作业全部由后端 Python 真实计算并预先跑出结果，线上静态版点开即可查看每项的参数、日志、图表与产物。
+
+> 🔵 **在线体验（点开即用）**：<a href="https://pengyun1314123.github.io/embodied-ai-work/" style="color:#0ea5e9;font-weight:600;font-size:1.05em">pengyun1314123.github.io/embodied-ai-work</a> ｜ 源码：[github.com/pengyun1314123/embodied-ai-work](https://github.com/pengyun1314123/embodied-ai-work) ｜ 理论手册：[具身智能算法工程师工作手册](https://pengyun1314123.github.io/embodied-ai-work/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%B7%A5%E4%BD%9C%E6%89%8B%E5%86%8C.html)
+
+| 分组 | 可执行的作业 |
+| --- | --- |
+| 数据与标注 | 样例数据生成 / 质量审计 / 清洗 / 归一化往返验证 / NPZ→LeRobot v3 转换 / 多源加权混合 |
+| 模型与训练 | VLA 架构探针、ACT chunk 回归、Diffusion Policy + DDIM、Flow Matching + Euler/Heun、AWAC 离线 RL、成功检测器、PBRS 奖励塑形 |
+| 推理与部署 | 推理耗时追踪、Temporal Ensembling、双频控制闭环、安全层故障注入、FP32/INT8/INT4 量化基准 |
+| 仿真与评测 | 域随机化迁移、系统辨识、成功率与 95% 置信区间、多 Benchmark 策略对比 |
+| 工程闭环 | 可复现实验 manifest、失败案例 Pareto 归因 |
+
+同时配套一份自包含的《具身智能算法工程师工作手册》（Markdown / 交互式 HTML，内嵌 8 个 Three.js 3D 场景），覆盖岗位职责、数据 / 训练 / 部署全链路、12 周路线图与故障排查。线上版本由 GitHub Actions 在 CI 中真实运行全部 24 项作业后导出为静态站点。
+
 ## 关注方向与技术雷达
 
 以下是我持续跟踪与复现的开源实现，既有我自己整理 / fork 的仓库，也列出各方向当前最有代表性的上游项目，方便按图索骥交流。**这些均非本人原创**，列出只为说明我关注的技术方向。
@@ -193,7 +209,7 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 
 ## 近期动态
 
-新增了llm领域的全流程方面的工作，欢迎指正建议 [LLM-WORK](https://github.com/pengyun1314123/llm-work)。同时也以一个具身智能工作者的角度详细列了任务的一角，后续逐步完善补充。[embodied-ai-work](https://github.com/pengyun1314123/embodied-ai-work) . 欢迎交流。
+新增了llm领域的全流程方面的工作，欢迎指正建议 [LLM-WORK](https://github.com/pengyun1314123/llm-work)。同时也以一个具身智能工作者的角度详细列了任务的一角，后续逐步完善补充。[embodied-ai-work](https://github.com/pengyun1314123/embodied-ai-work)（[在线实操平台 ↗](https://pengyun1314123.github.io/embodied-ai-work/)）. 欢迎交流。
 
 <p align="center">
   <a href="https://github.com/pengyun1314123">
