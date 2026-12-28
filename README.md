@@ -1,8 +1,14 @@
-<p align="center">
-  <img src="assets/selfshow.jpg" width="180" alt="彭云" />
-</p>
-
-### AIGC全栈工程师 ｜ 技术负责人 · 京东 / 腾讯 · 大模型应用 · 数字人 · 3D 视觉 · 3d渲染引擎专家 · 几何硕士 
+<table>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <img src="assets/selfshow.jpg" width="180" alt="彭云" />
+    </td>
+    <td valign="middle">
+      <h1>彭云 <small>waynepeng</small></h1>
+      <h3>AIGC全栈工程师 ｜ 技术负责人 · 京东 / 腾讯 · 大模型应用 · 数字人 · 3D 视觉 · 3d渲染引擎专家 · 几何硕士</h3>
+    </td>
+  </tr>
+</table>
 
 **思想为锚，AI为帆，目光所及皆为未来！把算法做成能跑、能落地、能交付的系统，也做成能支撑团队复用的体系。** 目前在京东做算法工程，围绕 **LLM / Agent**（记忆、RAG / 向量检索、后训练 LoRA / 蒸馏）、**AIGC 全模态生成**（图像 / 视频 / 3D / 纹理 / 动作）与数字人做应用落地；此前在腾讯担任 3D 数字人技术负责人，统筹商业化数字人与超写实数字人研发。
 
