@@ -187,7 +187,7 @@ AIGC 是我这几年的主线之一。我关注的不是单点效果，而是**�
 
 ## 近期动态
 
-近期我在做大量小应用。在 AI 的助力下，我感觉自己无比强大；待后续部署到云端服务后会陆续开放，敬请期待。
+新增了llm领域的全流程方面的工作，欢迎指正建议 [LLM-WORK](https://github.com/pengyun1314123/llm-work)。同时也以一个具身智能工作者的角度详细列了任务的一角，后续逐步完善补充。[embodied-ai-work](https://github.com/pengyun1314123/embodied-ai-work) . 欢迎交流。
 
 <p align="center">
   <a href="https://github.com/pengyun1314123">
